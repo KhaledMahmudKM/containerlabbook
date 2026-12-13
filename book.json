@@ -6,6 +6,11 @@
   "version": "1.0",
   "description": "A practical, hands-on guide to building network labs with ContainerLab, using FRR and Linux.",
   "homeUrl": "https://khaledmahmudkm.github.io/stacks/",
+  "url": "https://khaledmahmudkm.github.io/containerlabbook/",
   "logo": "logo.svg",
-  "math": false
+  "math": false,
+  "stacks": {
+    "type": "book",
+    "summary":"A practical, hands-on guide to building network labs with ContainerLab, using FRR and Linux."
+  }
 }
